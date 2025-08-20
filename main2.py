@@ -1,0 +1,8 @@
+p1=()
+print(p1)
+p2=(1,3,5,7,9,11)
+print(p2)
+p3=("Ayesha",36,3.44,False)
+print(p3)
+p4=("Rose","Jasmine","Lily","Sunflower","Daffodill","Tulips","Floating lily","Lavender")
+print(p4[7])
